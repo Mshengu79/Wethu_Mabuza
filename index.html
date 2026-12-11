@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of John Smith, software engineer and IT student.">
+  <title>Wethu Mabuza | Software Engineer</title>
+  <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg fixed-top" aria-label="Main navigation">
+    <div class="container">
+      <a href="#home" class="navbar-brand fw-bold"><span>Wethu</span> Mabuza</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav ms-auto text-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7 order-2 order-lg-1">
+            <p class="eyebrow mb-3">Available for opportunities</p>
+            <h1>Hi, I'm <span>Wethu Mabuza.</span></h1>
+            <p class="hero-lead">Software engineer and BSc IT student building thoughtful web applications, reliable databases, and practical AI solutions.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a class="btn btn-primary btn-lg" href="#contact">Hire Me <i class="fa-solid fa-arrow-right ms-2"></i></a>
+              <a class="btn btn-outline-dark btn-lg" href="#portfolio">See My Work</a>
+            </div>
+          </div>
+          <div class="col-lg-5 order-1 order-lg-2">
+            <div class="portrait-wrap">
+              <div class="portrait-accent"></div>
+              <img src="images/IMG_1635.jpg" class="portrait" alt="Portrait of John Smith" loading="eager">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="row align-items-start g-5">
+          <div class="col-lg-4">
+            <p class="section-kicker">About me</p>
+            <h2>Curious by nature, purposeful by design.</h2>
+          </div>
+          <div class="col-lg-7 offset-lg-1 about-copy">
+            <p class="lead">I am a Bachelor of Science in Information Technology student at the University of Eswatini, with a strong interest in technology and its potential to solve real-world problems.</p>
+            <p>My work spans AI, software development, web technologies, and innovative digital solutions that make everyday tasks easier and more efficient. I have experience with HTML, CSS, Bootstrap, JavaScript, Java, Python, Dart, Flutter, and MySQL.</p>
+            <!--<div class="stats">
+              <div><strong>6+</strong><span>Core technologies</span></div>
+              <div><strong>4</strong><span>Areas of expertise</span></div>
+              <div><strong>1</strong><span>Growth mindset</span></div>
+            </div> -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="services">
+      <div class="container">
+        <div class="section-heading text-center">
+          <p class="section-kicker">What I do</p>
+          <h2>Services & capabilities</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <article class="service-card h-100">
+              <div class="service-icon mx-auto"><i class="fa-solid fa-laptop-code"></i></div>
+              <h3 class="text-center">Technical Development</h3>
+              <ul>
+                <li>Web development</li>
+                <li>Database design & optimization</li>
+                <li>Web hosting solutions</li>
+                <li>Practical AI solutions</li>
+              </ul>
+            </article>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <article class="service-card h-100">
+              <div class="service-icon mx-auto"><i class="fa-solid fa-code text-center"></i></div>
+              <h3 class="text-center">Technologies</h3>
+              <ul>
+                <li>HTML5, CSS3 & JavaScript</li>
+                <li>Dart & Flutter</li>
+                <li>Java & Python</li>
+                <li>SQL & MySQL</li>
+              </ul>
+            </article>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <article class="service-card h-100">
+              <div class="service-icon mx-auto"><i class="fa-solid fa-users"></i></div>
+              <h3 class="text-center">Soft Skills</h3>
+              <ul>
+                <li>Problem analysis</li>
+                <li>Analytical thinking</li>
+                <li>Team collaboration</li>
+                <li>Program mentorship</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-heading text-center">
+          <p class="section-kicker">Selected work</p>
+          <h2>A few things I build</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <article class="project-card h-100">
+              <div class="project-preview preview-blue">
+                <img src="images/matrim.jpg" alt="Academic Tool">
+                <i class="fa-solid fa-calendar-days"></i>
+                <span><a href="https://mshengu79.github.io/cordillera-events/" target="_blank" class="text-decoration-none text-white">View Project</a>
+                </span>
+              </div>
+              <div class="project-body">
+                <p class="project-type">Responsive Website</p>
+                <h3>Event Planner</h3>
+                <p>Romantic floral arches, table styling, ceremony backdrops and customized color palettes.</p>
+                <div class="tags"><span>HTML5/CSS3</span><span>Bootstrap</span></div>
+                <div class="tags"><span>JavaScript</span></div>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <article class="project-card h-100">
+              <div class="project-preview preview-green">
+                <i class="fa-solid fa-database"></i>
+                <span>Data Platform</span>
+              </div>
+              <div class="project-body">
+                <p class="project-type">Full-stack Solution</p>
+                <h3>Student Resource Hub</h3>
+                <p>A central place for course materials, announcements, and organized student resources.</p>
+                <div class="tags"><span>Java</span><span>MySQL</span></div>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <article class="project-card h-100">
+              <div class="project-preview preview-purple">
+                <i class="fa-solid fa-robot"></i>
+                <span>AI Assistant</span>
+              </div>
+              <div class="project-body">
+                <p class="project-type">AI Integration</p>
+                <h3>Learning Assistant</h3>
+                <p>A concept for using AI to summarize study topics and answer focused learning questions.</p>
+                <div class="tags"><span>Python</span><span>AI</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-panel">
+          <div>
+            <p class="section-kicker">Let's connect</p>
+            <h2>Have a project in mind?</h2>
+            <p>I'm open to internships, collaborative projects, and freelance opportunities.</p>
+          </div>
+          <a class="btn btn-light btn-lg" href="mailto:johnsmith@example.com">Send an Email <i class="fa-solid fa-paper-plane ms-2"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+
+    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-3">
+      <p class="mb-0">&copy; <span id="year"></span> Wethu Mabuza</p>
+      <p>
+        <i class="fa-solid fa-location-dot"></i> <span>Matsapha Kwaluseni, Mbabane</span>
+      </p>
+      <div class="footer-connect text-center text-sm-end">
+        <p class="connect-title mb-2">Let's Connect</p>
+        <div class="social-links justify-content-center justify-content-sm-end">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://wa.me/79663920" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="tel:+26879663920" aria-label="Phone" title="Phone"><i class="fa-solid fa-phone"></i></a>
+          <a href="#home" aria-label="Back to top" title="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
